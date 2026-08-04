@@ -1,4 +1,4 @@
-# Sistem Multiagent Adaptiv + Algoritmi Genetici — Simulare Piață Bursieră
+# Sistem Multiagent Pentru Simularea Pietei Bursiere
 
 Simulator agent-based al unei piețe bursiere: patru tipuri de participanți reali (investitori
 retail, investitori instituționali, brokeri/dealeri, market makeri) tranzacționează pe un order
@@ -73,9 +73,9 @@ cd backend
 python scripts/run_headless.py --generations 5 --seed 42
 ```
 
-## Validare față de piața reală (fapte stilizate)
+## Validare față de piața reală
 
-Panoul "Fapte stilizate" din dashboard (și scriptul CLI `scripts/analyze_stylized_facts.py`)
+Panoul „Simulare vs. Piață reală” din dashboard (și scriptul CLI `scripts/analyze_stylized_facts.py`)
 compară statistici standard din literatura de econofizică (exces de curtoză/cozi grase,
 volatility clustering, autocorelația randamentelor) calculate din simulare cu aceleași statistici
 calculate pe date reale, preluate live de la Yahoo Finance (fără cheie API, fără pachete
