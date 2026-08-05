@@ -10,7 +10,7 @@ from app.simulation.orchestrator import SimulationOrchestrator
 
 LABELS = {
     "n_days": "Număr de zile",
-    "excess_kurtosis": "Exces de curtoză (real: > 0)",
+    "excess_kurtosis": "Coeficient de boltire (real: > 0)",
     "return_autocorr_lag1": "Predictibilitate randamente (real: ~ 0)",
     "vol_clustering_lag1": "Aglomerare volatilitate (real: > 0)",
     "annualized_volatility": "Volatilitate anualizată",
